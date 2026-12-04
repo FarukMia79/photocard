@@ -240,16 +240,16 @@
                                 <div
                                     class="w-44 h-36 bg-white shadow-lg flex flex-col justify-between transform group-hover:scale-105 transition duration-300 relative rounded-md overflow-hidden border border-gray-200">
                                     <svg viewBox="0 0 176 144" class="absolute inset-0 w-full h-full pointer-events-none">
-                                        <path d="M 102 0 C 132 38, 156 68, 154 102 C 152 124, 86 134, 0 138 L 0 144 L 176 144 L 176 0 Z" fill="#021d6b" />
-                                        <path d="M 102 0 C 132 38, 156 68, 154 102 C 152 124, 86 134, 0 138" fill="none" stroke="#d60000" stroke-width="3.5" />
+                                        <path d="M 102 0 C 132 38, 156 68, 154 102 C 152 124, 86 134, 0 138 L 0 144 L 176 144 L 176 0 Z" fill="#2B1B59" />
+                                        <path d="M 102 0 C 132 38, 156 68, 154 102 C 152 124, 86 134, 0 138" fill="none" stroke="#C12684" stroke-width="3.5" />
                                     </svg>
                                     <div class="relative z-10 p-2.5 flex justify-between items-start">
-                                        <span class="text-[8px] font-bold text-[#021d6b]">LOGO</span>
-                                        <span class="bg-[#d60000] text-white text-[7px] font-bold px-1.5 py-0.5 rounded-sm">তারিখ</span>
+                                        <span class="text-[8px] font-bold text-[#2B1B59]">LOGO</span>
+                                        <span class="bg-[#C12684] text-white text-[7px] font-bold px-1.5 py-0.5 rounded-sm">তারিখ</span>
                                     </div>
                                     <div class="relative z-10 px-2.5 pb-4">
                                         <p class="text-[8px] font-bold text-gray-800 leading-tight">“উক্তি ও বক্তব্য...”</p>
-                                        <p class="text-[7px] font-bold text-[#155eef] mt-1">বক্তার নাম</p>
+                                        <p class="text-[7px] font-bold text-[#2B1B59] mt-1">বক্তার নাম</p>
                                     </div>
                                 </div>
                                 <span
@@ -272,6 +272,58 @@
                             <div
                                 class="w-full py-2.5 bg-gradient-to-r from-[#2B1B59] to-[#C12684] hover:from-[#201344] hover:to-[#a91d71] text-white font-bold text-xs rounded-xl flex items-center justify-center gap-2 shadow-md shadow-pink-200 transition duration-200">
                                 <span>Edit (Design 6)</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </router-link>
+
+                    <!-- Template Card 7 (Design 7 - Health & Quote Red Wave Card) -->
+                    <router-link :to="{ name: 'Design_7' }"
+                        class="bg-white rounded-2xl border-2 border-[#2B1B59]/15 shadow-md overflow-hidden hover:shadow-xl hover:border-[#C12684] transition-all duration-300 group flex flex-col justify-between relative cursor-pointer block">
+                        <span
+                            class="absolute top-3 right-3 z-10 bg-gradient-to-r from-[#9e0000] to-red-600 text-white text-[10px] font-black px-2.5 py-1 rounded-full shadow-md uppercase tracking-wider">
+                            New ✨
+                        </span>
+                        <div>
+                            <div
+                                class="relative h-48 bg-gradient-to-br from-red-50 to-slate-100 overflow-hidden flex items-center justify-center p-4">
+                                <div
+                                    class="w-44 h-36 bg-white shadow-lg flex flex-col justify-between transform group-hover:scale-105 transition duration-300 relative rounded-md overflow-hidden border border-gray-200">
+                                    <svg viewBox="0 0 176 144" class="absolute inset-0 w-full h-full pointer-events-none">
+                                        <path d="M 0 0 L 176 0 L 176 106 C 150 118, 120 120, 90 110 C 58 100, 28 88, 0 80 Z" fill="#0f766e" />
+                                    </svg>
+                                    <div class="relative z-10 p-2.5 text-right">
+                                        <p class="text-[8px] font-bold text-white leading-tight">পরামর্শ ও উক্তি...</p>
+                                        <p class="text-[7px] text-white/80 mt-2">বক্তার নাম</p>
+                                    </div>
+                                    <div class="relative z-10 h-3 bg-[#042f2e] px-2 flex items-center justify-between text-[6px] text-white">
+                                        <span>তারিখ</span>
+                                        <span>website</span>
+                                    </div>
+                                </div>
+                                <span
+                                    class="absolute top-3 left-3 bg-gradient-to-r from-[#2B1B59] to-[#C12684] text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow-md">
+                                    Facebook 1:1
+                                </span>
+                            </div>
+                            <div class="p-5">
+                                <h3
+                                    class="font-bold text-base text-gray-900 group-hover:text-[#C12684] transition flex items-center gap-2">
+                                    Health & Quote Card - Design 7
+                                    <span class="w-2 h-2 rounded-full bg-[#C12684] animate-pulse"></span>
+                                </h3>
+                                <p class="text-xs text-gray-500 mt-1">
+                                    Crimson curved wave card with right-aligned quote, speaker cutout on left, logo, and dark maroon footer.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-5 pb-5 pt-0">
+                            <div
+                                class="w-full py-2.5 bg-gradient-to-r from-[#2B1B59] to-[#C12684] hover:from-[#201344] hover:to-[#a91d71] text-white font-bold text-xs rounded-xl flex items-center justify-center gap-2 shadow-md shadow-pink-200 transition duration-200">
+                                <span>Edit (Design 7)</span>
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                         d="M14 5l7 7m0 0l-7 7m7-7H3"></path>

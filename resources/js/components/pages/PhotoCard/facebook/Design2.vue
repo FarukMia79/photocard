@@ -211,8 +211,8 @@ export default {
         logo: defaultLogo,
         headline: 'তুমি কে আমি কে, ইন্ট্রোডার ইন্ট্রোডার',
         subHeadline: 'নিয়েছি তো ইন্ট্রো, আরও নেব আউটট্রো',
-        youtube: 'testo life tv',
-        facebook: 'testo life tv',
+        youtube: '@testolifetv',
+        facebook: 'testolifetv',
         date: getTodayBanglaDate()
       }
     };

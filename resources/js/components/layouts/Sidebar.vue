@@ -135,6 +135,14 @@
                                                 <span class="w-1.5 h-1.5 rounded-full bg-gray-300"></span>
                                                 <span>Design 6</span>
                                             </router-link>
+
+                                            <router-link :to="{ name: 'Design_7' }" 
+                                                active-class="bg-pink-50 text-[#C12684] font-bold"
+                                                @click="closeMobileSidebar"
+                                                class="flex items-center gap-2 py-1.5 px-2.5 text-[12px] text-gray-500 hover:text-[#C12684] hover:bg-pink-50/50 rounded-lg transition">
+                                                <span class="w-1.5 h-1.5 rounded-full bg-gray-300"></span>
+                                                <span>Design 7</span>
+                                            </router-link>
                                         </div>
                                     </div>
 

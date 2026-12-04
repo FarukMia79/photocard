@@ -228,8 +228,8 @@ export default {
         logo: defaultLogo,
         headline: 'আমার সোনার বাংলা',
         subHeadline: 'আমি ইন্ট্রোডারকে ভালোবাসি',
-        facebook: 'testo life tv',
-        youtube: 'testo life tv'
+        facebook: 'testolifetv',
+        youtube: '@testolifetv'
       }
     };
   },

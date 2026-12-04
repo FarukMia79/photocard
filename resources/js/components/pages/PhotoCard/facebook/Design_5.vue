@@ -236,8 +236,8 @@ export default {
         headline: 'প্রেস ব্রিফিংয়ে লিটন:',
         bodyLine1: 'টাইগারদের ব্যর্থতার পেছনে দায়ী লিটন',
         bodyLine2: 'চাইলেন কঠোর দৃষ্টান্তমূলক শাস্তি।',
-        youtube: 'testo life tv',
-        facebook: 'testo life tv'
+        youtube: '@testolifetv',
+        facebook: 'testolifetv'
       }
     };
   },

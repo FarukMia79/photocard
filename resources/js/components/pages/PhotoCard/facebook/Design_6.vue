@@ -18,11 +18,27 @@
         <!-- বাম পাশ: কার্ড এডিটর -->
         <div class="bg-white rounded-2xl shadow-xl shadow-gray-200/50 p-8 border border-gray-100">
           <div class="flex items-center gap-2 mb-6">
-            <span class="w-1.5 h-6 bg-[#021d6b] rounded-full"></span>
+            <span class="w-1.5 h-6 rounded-full" :style="{ backgroundColor: activeTheme.accent }"></span>
             <h2 class="text-lg font-bold">কার্ডের তথ্য পরিবর্তন করুন</h2>
           </div>
 
           <div class="space-y-5">
+            <!-- কালার থিম সিলেক্টর -->
+            <div>
+              <label class="block text-[11px] font-bold text-gray-500 uppercase tracking-wider mb-2">কার্ডের কালার থিম</label>
+              <div class="flex flex-wrap gap-2">
+                <button v-for="theme in themes" :key="theme.id" type="button"
+                  @click="selectedThemeId = theme.id"
+                  :class="[
+                    'flex items-center gap-2 px-3 py-1.5 rounded-xl border text-xs font-semibold transition cursor-pointer',
+                    selectedThemeId === theme.id ? 'border-gray-900 bg-gray-100 shadow-sm' : 'border-gray-200 bg-white hover:bg-gray-50'
+                  ]">
+                  <span class="w-3.5 h-3.5 rounded-full border border-black/10" :style="{ backgroundColor: theme.primary }"></span>
+                  <span class="w-3.5 h-3.5 rounded-full -ml-3 border border-white" :style="{ backgroundColor: theme.accent }"></span>
+                  <span>{{ theme.name }}</span>
+                </button>
+              </div>
+            </div>
             <!-- ফাইল আপলোড -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div class="space-y-1">
@@ -97,27 +113,27 @@
                 <img :src="worldMap" alt=""
                   class="absolute inset-0 w-full h-full object-cover opacity-15 pointer-events-none z-0" />
 
-                <!-- নেভি ব্লু ও লাল কার্ভড ব্যাকগ্রাউন্ড (SVG) -->
+                <!-- থিম অনুযায়ী কার্ভড ব্যাকগ্রাউন্ড (SVG) -->
                 <svg viewBox="0 0 500 500" class="absolute inset-0 w-full h-full pointer-events-none z-10">
                   <defs>
                     <pattern id="blueDotsPattern" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
-                      <circle cx="5" cy="5" r="3" fill="#1238a8" opacity="0.55" />
+                      <circle cx="5" cy="5" r="3" :fill="activeTheme.dotColor" opacity="0.55" />
                     </pattern>
                     <clipPath id="navyCurveClip">
                       <path d="M 288 0 C 375 105, 448 195, 444 308 C 440 392, 245 438, 0 462 L 0 500 L 500 500 L 500 0 Z" />
                     </clipPath>
                   </defs>
 
-                  <!-- গাঢ় নীল ব্যাকগ্রাউন্ড -->
+                  <!-- মূল কার্ভড ব্যাকগ্রাউন্ড -->
                   <path d="M 288 0 C 375 105, 448 195, 444 308 C 440 392, 245 438, 0 462 L 0 500 L 500 500 L 500 0 Z"
-                    fill="#021d6b" />
+                    :fill="activeTheme.primary" />
 
-                  <!-- নীল অংশের ভেতর ডট প্যাটার্ন -->
+                  <!-- ব্যাকগ্রাউন্ডের ভেতর ডট প্যাটার্ন -->
                   <rect x="0" y="0" width="500" height="500" fill="url(#blueDotsPattern)" clip-path="url(#navyCurveClip)" />
 
-                  <!-- লাল বাঁকানো বর্ডার -->
+                  <!-- অ্যাক্সেন্ট বাঁকানো বর্ডার -->
                   <path d="M 288 0 C 375 105, 448 195, 444 308 C 440 392, 245 438, 0 462"
-                    fill="none" stroke="#d60000" stroke-width="9" stroke-linecap="round" />
+                    fill="none" :stroke="activeTheme.accent" stroke-width="9" stroke-linecap="round" />
                 </svg>
 
                 <!-- টপ-লেফট লোগো -->
@@ -125,14 +141,14 @@
                   <img :src="cardData.logo" alt="Logo" class="h-12 max-w-[160px] object-contain object-left" />
                 </div>
 
-                <!-- টপ-রাইট তারিখের লাল ব্যাজ -->
+                <!-- টপ-রাইট তারিখের ব্যাজ -->
                 <div class="absolute top-6 right-7 z-20">
                   <div class="relative">
                     <!-- নিচের সাদা আউটলাইন অ্যাক্সেন্ট -->
                     <div class="absolute top-[3px] left-[4px] w-full h-full border-r border-b border-white/70 rounded-sm pointer-events-none"
                       style="transform: skewX(-18deg);"></div>
-                    <div class="bg-[#d60000] text-white px-5 py-1.5 shadow-md rounded-sm"
-                      style="transform: skewX(-18deg);">
+                    <div class="text-white px-5 py-1.5 shadow-md rounded-sm"
+                      :style="{ backgroundColor: activeTheme.accent, transform: 'skewX(-18deg)' }">
                       <span class="block text-[15px] font-bold tracking-wide whitespace-nowrap"
                         style="transform: skewX(18deg);">
                         {{ cardData.date }}
@@ -151,10 +167,12 @@
 
                 <!-- বক্তার নাম ও পদবি -->
                 <div class="absolute bottom-[68px] left-7 z-20 max-w-[260px]">
-                  <h2 class="text-[#155eef] font-extrabold text-[20px] leading-snug tracking-normal">
+                  <h2 class="font-extrabold text-[20px] leading-snug tracking-normal"
+                    :style="{ color: activeTheme.nameColor }">
                     {{ cardData.speakerName }}
                   </h2>
-                  <p class="text-[#dc2626] font-bold text-[13px] leading-tight mt-0.5">
+                  <p class="font-bold text-[13px] leading-tight mt-0.5"
+                    :style="{ color: activeTheme.titleColor }">
                     {{ cardData.speakerTitle }}
                   </p>
                 </div>
@@ -190,7 +208,7 @@
 <script>
 import html2canvas from 'html2canvas-pro';
 import defaultLogo from '../../../../assets/logo.png';
-import defaultPhoto from '../../../../assets/mir_asrafali.jpg';
+import defaultPhoto from '../../../../assets/dummy-speaker.png';
 import worldMap from '../../../../assets/world-dotted-map.svg';
 
 function getTodayBanglaDate() {
@@ -216,6 +234,13 @@ export default {
     return {
       scale: 1,
       worldMap,
+      selectedThemeId: 'royal-magenta',
+      themes: [
+        { id: 'royal-magenta', name: 'পার্পল-পিংক', primary: '#2B1B59', accent: '#C12684', dotColor: '#5b3fa8', nameColor: '#2B1B59', titleColor: '#C12684' },
+        { id: 'emerald-gold', name: 'এমেরাল্ড-অরেঞ্জ', primary: '#064e3b', accent: '#ea580c', dotColor: '#059669', nameColor: '#065f46', titleColor: '#ea580c' },
+        { id: 'teal-coral', name: 'টিল-কোরাল', primary: '#0f766e', accent: '#e11d48', dotColor: '#14b8a6', nameColor: '#0f766e', titleColor: '#e11d48' },
+        { id: 'slate-amber', name: 'স্লেট-অ্যাম্বার', primary: '#1e293b', accent: '#d97706', dotColor: '#475569', nameColor: '#1e293b', titleColor: '#d97706' }
+      ],
       cardData: {
         mainImage: defaultPhoto,
         logo: defaultLogo,
@@ -229,6 +254,9 @@ export default {
   },
 
   computed: {
+    activeTheme() {
+      return this.themes.find(t => t.id === this.selectedThemeId) || this.themes[0];
+    },
     scalerStyle() {
       return {
         width: `${500 * this.scale}px`,
