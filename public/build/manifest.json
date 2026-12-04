@@ -1,10 +1,21 @@
 {
-  "_textLimiter-HNjYlvun.js": {
-    "file": "assets/textLimiter-HNjYlvun.js",
-    "name": "textLimiter",
+  "_logo-CJGX02l1.js": {
+    "file": "assets/logo-CJGX02l1.js",
+    "name": "logo",
     "assets": [
       "assets/logo-DCvjspLU.png"
     ]
+  },
+  "_mir_asrafali-DzGUwC71.js": {
+    "file": "assets/mir_asrafali-DzGUwC71.js",
+    "name": "mir_asrafali",
+    "assets": [
+      "assets/mir_asrafali-CgeTLUgX.jpg"
+    ]
+  },
+  "_textLimiter-COWObVsa.js": {
+    "file": "assets/textLimiter-COWObVsa.js",
+    "name": "textLimiter"
   },
   "node_modules/@fortawesome/fontawesome-free/webfonts/fa-brands-400.woff2": {
     "file": "assets/fa-brands-400-Bs6tcqqs.woff2",
@@ -43,7 +54,7 @@
     "src": "public/uploads/image/cards/design-5.png"
   },
   "resources/css/app.css": {
-    "file": "assets/app-VdatNYR1.css",
+    "file": "assets/app-B3aKIl6A.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -52,7 +63,7 @@
     ]
   },
   "resources/js/app.js": {
-    "file": "assets/app-B9larXOr.js",
+    "file": "assets/app-DP6Q1rEF.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
@@ -62,10 +73,11 @@
       "resources/js/components/pages/PhotoCard/facebook/Design2.vue",
       "resources/js/components/pages/PhotoCard/facebook/Design_3.vue",
       "resources/js/components/pages/PhotoCard/facebook/Design_4.vue",
-      "resources/js/components/pages/PhotoCard/facebook/Design_5.vue"
+      "resources/js/components/pages/PhotoCard/facebook/Design_5.vue",
+      "resources/js/components/pages/PhotoCard/facebook/Design_6.vue"
     ],
     "css": [
-      "assets/app-D5Wa020J.css"
+      "assets/app-xAfYHklp.css"
     ]
   },
   "resources/js/assets/cricket.jpg": {
@@ -88,8 +100,12 @@
     "file": "assets/world-dotted-map-ClaClLxD.png",
     "src": "resources/js/assets/world-dotted-map.png"
   },
+  "resources/js/assets/world-dotted-map.svg": {
+    "file": "assets/world-dotted-map-AY699UCz.svg",
+    "src": "resources/js/assets/world-dotted-map.svg"
+  },
   "resources/js/components/dashboard.vue": {
-    "file": "assets/dashboard-B2nzn54-.js",
+    "file": "assets/dashboard-D2fuFSuW.js",
     "name": "dashboard",
     "src": "resources/js/components/dashboard.vue",
     "isDynamicEntry": true,
@@ -105,12 +121,13 @@
     ]
   },
   "resources/js/components/pages/PhotoCard/facebook/Design2.vue": {
-    "file": "assets/Design2-CI-WOP5Q.js",
+    "file": "assets/Design2-D8ZPRDwD.js",
     "name": "Design2",
     "src": "resources/js/components/pages/PhotoCard/facebook/Design2.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_textLimiter-HNjYlvun.js",
+      "_logo-CJGX02l1.js",
+      "_textLimiter-COWObVsa.js",
       "resources/js/app.js"
     ],
     "css": [
@@ -118,28 +135,28 @@
     ]
   },
   "resources/js/components/pages/PhotoCard/facebook/Design_1.vue": {
-    "file": "assets/Design_1-DEnb1l72.js",
+    "file": "assets/Design_1-5Aqwyoig.js",
     "name": "Design_1",
     "src": "resources/js/components/pages/PhotoCard/facebook/Design_1.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_textLimiter-HNjYlvun.js",
+      "_logo-CJGX02l1.js",
+      "_mir_asrafali-DzGUwC71.js",
+      "_textLimiter-COWObVsa.js",
       "resources/js/app.js"
     ],
     "css": [
-      "assets/Design_1-BjIA4Ux3.css"
-    ],
-    "assets": [
-      "assets/mir_asrafali-CgeTLUgX.jpg"
+      "assets/Design_1-qeCjI5mf.css"
     ]
   },
   "resources/js/components/pages/PhotoCard/facebook/Design_3.vue": {
-    "file": "assets/Design_3-CbO8ez2I.js",
+    "file": "assets/Design_3-W84PLsZM.js",
     "name": "Design_3",
     "src": "resources/js/components/pages/PhotoCard/facebook/Design_3.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_textLimiter-HNjYlvun.js",
+      "_logo-CJGX02l1.js",
+      "_textLimiter-COWObVsa.js",
       "resources/js/app.js"
     ],
     "css": [
@@ -147,12 +164,13 @@
     ]
   },
   "resources/js/components/pages/PhotoCard/facebook/Design_4.vue": {
-    "file": "assets/Design_4-C1O4a1HI.js",
+    "file": "assets/Design_4-Dlf4FE7G.js",
     "name": "Design_4",
     "src": "resources/js/components/pages/PhotoCard/facebook/Design_4.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_textLimiter-HNjYlvun.js",
+      "_logo-CJGX02l1.js",
+      "_textLimiter-COWObVsa.js",
       "resources/js/app.js"
     ],
     "css": [
@@ -164,12 +182,13 @@
     ]
   },
   "resources/js/components/pages/PhotoCard/facebook/Design_5.vue": {
-    "file": "assets/Design_5-CcA5RKz9.js",
+    "file": "assets/Design_5-CTQftGa6.js",
     "name": "Design_5",
     "src": "resources/js/components/pages/PhotoCard/facebook/Design_5.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_textLimiter-HNjYlvun.js",
+      "_logo-CJGX02l1.js",
+      "_textLimiter-COWObVsa.js",
       "resources/js/app.js"
     ],
     "css": [
@@ -177,6 +196,23 @@
     ],
     "assets": [
       "assets/cricket-CMDNz02R.jpg"
+    ]
+  },
+  "resources/js/components/pages/PhotoCard/facebook/Design_6.vue": {
+    "file": "assets/Design_6-NqrsP485.js",
+    "name": "Design_6",
+    "src": "resources/js/components/pages/PhotoCard/facebook/Design_6.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_logo-CJGX02l1.js",
+      "_mir_asrafali-DzGUwC71.js",
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/Design_6-BjrgmrGH.css"
+    ],
+    "assets": [
+      "assets/world-dotted-map-AY699UCz.svg"
     ]
   }
 }
