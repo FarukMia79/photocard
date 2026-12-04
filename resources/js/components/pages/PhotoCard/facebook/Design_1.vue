@@ -91,8 +91,8 @@
                 </div>
 
                 <div class="absolute top-[230px] left-1/2 -translate-x-1/2 z-10">
-                  <div class="w-[100px] h-[100px] bg-white rounded-full p-1.5 border-[4px] border-[#a01616] shadow-xl">
-                    <img :src="cardData.logo" class="w-full h-full object-contain rounded-full" />
+                  <div class="w-[100px] h-[100px] bg-white rounded-full p-3.5 border-[4px] border-[#a01616] shadow-xl flex items-center justify-center overflow-hidden">
+                    <img :src="cardData.logo" class="w-full h-full object-contain" />
                   </div>
                 </div>
 
